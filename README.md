@@ -81,6 +81,18 @@ The RAG pipeline is implemented with multiple quality-improving stages:
 - Each sentence in the generated answer is validated against the retrieved context
 - Unsupported sentences are removed
 - The final answer contains only grounded information, with source attribution
+
+## Use of LangChain
+
+LangChain is used selectively in this project as an orchestration and abstraction layer,
+not as a black-box solution.
+
+Specifically, LangChain is used for:
+- building an LLM-powered SQL Agent
+- constructing a modular RAG chain
+- managing prompts and tool interfaces
+
+
 ## How to Run
 
 1. Install dependencies:
