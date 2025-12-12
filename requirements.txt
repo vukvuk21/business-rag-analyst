@@ -1,0 +1,13 @@
+python-dotenv
+openai
+tiktoken
+pydantic
+pdfplumber
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+sqlalchemy
+faiss-cpu
+sqlalchemy
+
